@@ -9,7 +9,7 @@ I stay hands-on in architecture and engineering while leading teams from product
 <!-- ACTIVITY:START -->
 ## Last 90 days
 
-![2,342 GitHub contributions across 60 active days over the last 90 days](assets/activity-90-days.svg)
+![2,424 GitHub contributions across 61 active days over the last 90 days](assets/activity-90-days.svg)
 
 **Current focus:** [Warehouse design](https://github.com/karthikbala/aislewise-showcase) · [Contract intelligence](https://github.com/karthikbala/ace-contract-intelligence-showcase) · [Logistics and tracking](https://github.com/karthikbala/container-sourcing)
 
